@@ -1,0 +1,37 @@
+/* Cabecera: logo a la izquierda y menú a la derecha */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Texto del logo ("EntreCasas") */
+header > a {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--verde);
+}
+
+/* Contenido central de la página */
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 20px 60px;
+}
+
+/* Pie de página */
+footer {
+  padding: 20px;
+  text-align: center;
+  font-size: 14px;
+  color: var(--texto-suave);
+  border-top: 1px solid var(--borde);
+}

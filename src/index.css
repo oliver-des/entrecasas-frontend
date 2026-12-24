@@ -1,0 +1,50 @@
+/* Colores de la web. */
+:root {
+  --verde: #147D68;
+  --verde-oscuro: #0D5C4C;
+  --verde-claro: #DDF2E9;
+  --fondo: #FAF8F3;
+  --texto: #202B28;
+  --texto-suave: #5f6b6a;
+  --borde: #E8D8C8;
+}
+
+
+/* Reset básico */
+* {
+  box-sizing: border-box;
+}
+
+
+body {
+  margin: 0;
+  font-family: 'DM Sans', sans-serif;
+  line-height: 1.6;
+  color: var(--texto);
+  background: var(--fondo);
+}
+
+h1,
+h2,
+p {
+  font-family: 'Fraunces', serif;
+  font-weight: 600;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+input,
+button {
+  font: inherit;
+}
+
+/* El footer queda abajo aunque haya poco contenido. */
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}

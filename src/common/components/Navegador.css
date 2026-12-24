@@ -1,0 +1,59 @@
+/* Móvil primero: enlaces del menú en una sola fila (inline) */
+header nav ul {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 4px 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Enlaces normales */
+header nav a {
+  display: inline-block;
+  padding-bottom: 3px;
+  font-size: 13px;
+  color: var(--texto-suave);
+  white-space: nowrap;
+  border-bottom: 2px solid transparent;
+}
+
+/* Enlace al pasar el ratón o cuando es la página actual */
+header nav a:hover,
+header nav a.activo {
+  color: var(--verde);
+  border-bottom-color: var(--verde);
+}
+
+/* Último enlace ("Regístrate gratis") con forma de botón */
+header nav li:last-child a {
+  padding: 5px 10px;
+  color: white;
+  background: var(--verde);
+  border: none;
+  border-radius: 999px;
+}
+
+header nav li:last-child a:hover,
+header nav li:last-child a.activo {
+  color: white;
+  background: var(--verde-oscuro);
+}
+
+/* Móvil mediano en adelante: más tamaño y más espacio entre enlaces */
+@media (min-width: 576px) {
+  header nav ul {
+    gap: 8px 20px;
+  }
+
+  header nav a {
+    font-size: 15px;
+  }
+
+  header nav li:last-child a {
+    padding: 8px 16px;
+  }
+}
